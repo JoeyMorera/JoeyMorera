@@ -46,18 +46,6 @@ TypeScript · React · Next.js · TailwindCSS · Node.js · Supabase · Figma
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=JoeyMorera&show_icons=true&theme=dark&bg_color=0d0d0d&border_color=1f1f1f&icon_color=3b82f6&title_color=ededed&text_color=888888&hide_border=false&count_private=true" />
-&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoeyMorera&layout=compact&theme=dark&bg_color=0d0d0d&border_color=1f1f1f&title_color=ededed&text_color=888888&hide_border=false&langs_count=6" />
-
-</div>
-
-<br/>
-
 ---
 
 <div align="center">
