@@ -1,53 +1,31 @@
-<div align="center">
+<p><img src="./assets/header.svg" width="100%" alt="Building software that feels right. Jocsan Morera, Software Engineer at Flywheel, Costa Rica." /></p>
+
+Hi, I'm Jocsan. I build web products from the database to the interface, mostly with **Next.js** and **Supabase**. At [Flywheel](https://github.com/FlywheelStudio) I work on client and in-house products. My focus is schema design, Row Level Security and Edge Functions, with an interface on top that feels effortless.
+
+**[Portfolio](https://jocsan-morera.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/jocsanmorera/)** &nbsp;·&nbsp; **[Email](mailto:jocsanmorera@gmail.com)**
 
 <br/>
 
-<h1>Jocsan Morera</h1>
+## Apuestica
 
-<p>Software Engineer &nbsp;·&nbsp; Escazú, Costa Rica</p>
+<a href="https://apuestica.app/"><img src="./assets/apuestica.webp" width="100%" alt="Apuestica home page" /></a>
 
-<br/>
+A prediction game built for the 2026 World Cup. Friends guess exact scores in private pools, set their own prizes and follow a live leaderboard.
 
-<a href="https://jocsan-morera.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/jocsan-morera-quiros-35506a1a5/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:jocsanmorera@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
+- **Private by design.** Row Level Security limits each player to the pools they joined.
+- **Scores itself.** An Edge Function updates every prediction once a result is confirmed.
+- **No app store.** It installs from the browser as a PWA, with push notifications.
 
-<br/><br/>
-
-</div>
-
----
-
-I build software at the intersection of engineering rigor and thoughtful design — products that are fast, accessible, and a joy to use.
-
-Currently working as a **Software Engineer** at **Flywheel**, building scalable web applications with a focus on performance and developer experience.
+Next.js, TypeScript, Supabase, Tailwind CSS &nbsp;·&nbsp; **[Visit apuestica.app](https://apuestica.app/)**
 
 <br/>
 
-## Stack
+## What I work with
 
-```
-TypeScript · React · Next.js · TailwindCSS · Node.js · Supabase · Figma
-```
-
-<br/>
-
-## Featured
-
-**[Apuestica](https://apuestica.app/)** — World Cup 2026 prediction platform. Real-time rankings, custom prizes, push notifications. Built with Next.js + Supabase. No app store needed — pure PWA.
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS<br/>
+**Backend:** Supabase, PostgreSQL, Edge Functions, Node.js<br/>
+**Design:** Figma
 
 <br/>
 
----
-
-<div align="center">
-<sub>Bachelor's Degree in Computer Systems Engineering · Universidad Fidelitas · 2023</sub>
-</div>
+<sub>Bachelor's degree in Computer Systems Engineering, Universidad Fidélitas, 2023. Spanish and English.</sub>
